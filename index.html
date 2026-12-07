@@ -7,19 +7,26 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <nav class="navbar">
+      <div class="nav-brand">CalcApp</div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Calculator</a></li>
+        <li><a href="index.html" class="active">BMI Calculator</a></li>
+        <li><a href="#">History</a></li>
+      </ul>
+    </nav>
+
     <main class="main-container">
       <header class="header">
         <h2>BMI CALCULATOR</h2>
       </header>
 
       <div class="card-body">
-        <!-- Unit Toggle -->
         <div class="toggle-group">
           <button type="button" class="toggle-btn active" id="standardBtn">Standard</button>
           <button type="button" class="toggle-btn" id="metricBtn">Metric</button>
         </div>
 
-        <!-- Input Fields -->
         <div class="form-group">
           <label for="height-value" class="field-label">Height</label>
           <div class="input-wrapper">
